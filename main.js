@@ -94,7 +94,7 @@ if (fine && !calm) {
 const canvas = $('#cosmos');
 if (canvas) {
   const ctx = canvas.getContext('2d');
-  const names = ['Branding', 'Websites', 'Content', 'Video', 'Ads', 'SEO', 'Apps', 'AI'];
+  const names = ['Branding', 'Websites', 'Content', 'Marketing', 'Ads', 'SEO', 'Apps', 'AI'];
   const N = 1500, golden = Math.PI * (3 - Math.sqrt(5));
   const dots = Array.from({ length: N }, (_, i) => {
     const y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), a = i * golden;
