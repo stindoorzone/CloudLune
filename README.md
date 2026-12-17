@@ -1,12 +1,11 @@
-# Cloudlune website
+# CloudLune website
 
-Static site (no build step). Pages: index, about, services, privacy, contact, 404.
+Static site, no build step. Upload every file to the root of the repository.
 
-## Run on GitHub Pages
-1. Create a repository and upload the contents of this folder to the root.
-2. Settings > Pages > Source: Deploy from a branch > main / (root).
-3. Open https://YOUR-USERNAME.github.io/REPO-NAME/
+Pages: index, services, about, contact, privacy, 404.
+Shared: style.css, main.js, unbounded.woff2, manrope.woff2, mark.jpg, favicon.png, og.jpg.
 
 ## Before going live
-- Replace hello@cloudlune.com with your real email in the HTML files and js/main.js.
+- Contact email: cloudlunetech@gmail.com (in the HTML pages and main.js).
 - Have privacy.html reviewed for the laws that apply to you.
+- 404.html assumes the site lives at /CloudLune/. Change its <base> tag if you move to your own domain.
